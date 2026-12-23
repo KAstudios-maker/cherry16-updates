@@ -1,0 +1,34 @@
+{
+  "version": "0.16.0",
+  "electron": "45.8.2",
+  "notes": [
+    "Cherry16 can now update itself, so there are no more zips to download.",
+    "Look for a new version any time in Settings, under Updates."
+  ],
+  "files": [
+    {
+      "name": "app.asar",
+      "path": "files/0.16.0/app.asar",
+      "size": 2472795,
+      "sha256": "566aa6c1b80c41e40307ea3b2a13b8fe0c41d3fad96e550c39ae68f6c0e1247b"
+    },
+    {
+      "name": "cherry-helper.exe",
+      "path": "files/0.16.0/cherry-helper.exe",
+      "size": 117248,
+      "sha256": "50622ba7bcf7a1cf48465534028f31cb2dcf54b05f7e7aaea80a438a55b7b441"
+    },
+    {
+      "name": "cherry-play.exe",
+      "path": "files/0.16.0/cherry-play.exe",
+      "size": 134144,
+      "sha256": "6a29865baadb5ffb5d97079f00ef47a2cfb1464f592606cb44f0dc807ea38c57"
+    },
+    {
+      "name": "cherry.cur",
+      "path": "files/0.16.0/cherry.cur",
+      "size": 158262,
+      "sha256": "c63e7834c764173d30f70ed887570320a83ee6925e13c32516d727ece3edb630"
+    }
+  ]
+}
