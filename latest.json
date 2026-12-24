@@ -1,34 +1,35 @@
 {
-  "version": "0.20.0",
+  "version": "0.21.0",
   "electron": "45.8.2",
   "notes": [
-    "Boxing: move freely around the ring. Step in to hit, step back to make them miss, and trap them on the ropes",
-    "Boxing: see the fight through your own eyes. Press V (or the right stick) to switch views",
-    "New boxing controls: W A S D to move, left and right click to punch, Space to dodge, Q to guard, E for a power punch",
-    "Playing boxing online needs this version on both PCs"
+    "Tokyo Apartment: go out of the front door and take the lift down to the streets of Tokyo, with shops, ramen, a café, a game centre, a shrine and people to talk to",
+    "The TV in the flat works. Pick up the remote (T, or Y on a controller) and watch YouTube on it, together with your friends",
+    "Voice chat goes with you: in the lift, in the shops and all over the neighbourhood",
+    "You get ¥5,000 a day for snacks, drinks, capsule toys and arcade games",
+    "Meeting friends in the apartment needs this version on every PC"
   ],
   "files": [
     {
       "name": "app.asar",
-      "path": "files/0.20.0/app.asar",
-      "size": 2658039,
-      "sha256": "9040556e76a7ed50fb6629ebc14e155cefead1bf2ae51d6c89e96da03427c4fa"
+      "path": "files/0.21.0/app.asar",
+      "size": 3335148,
+      "sha256": "fee8358db33a0048bf6f2a0aa6c3c138fd504cba768801f3111e1d0dd3ccf8ad"
     },
     {
       "name": "cherry-helper.exe",
-      "path": "files/0.20.0/cherry-helper.exe",
+      "path": "files/0.21.0/cherry-helper.exe",
       "size": 117248,
       "sha256": "50622ba7bcf7a1cf48465534028f31cb2dcf54b05f7e7aaea80a438a55b7b441"
     },
     {
       "name": "cherry-play.exe",
-      "path": "files/0.20.0/cherry-play.exe",
+      "path": "files/0.21.0/cherry-play.exe",
       "size": 134144,
       "sha256": "6a29865baadb5ffb5d97079f00ef47a2cfb1464f592606cb44f0dc807ea38c57"
     },
     {
       "name": "cherry.cur",
-      "path": "files/0.20.0/cherry.cur",
+      "path": "files/0.21.0/cherry.cur",
       "size": 158262,
       "sha256": "c63e7834c764173d30f70ed887570320a83ee6925e13c32516d727ece3edb630"
     }
