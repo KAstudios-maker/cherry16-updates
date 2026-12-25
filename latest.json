@@ -1,32 +1,35 @@
 {
-  "version": "0.21.2",
+  "version": "0.22.0",
   "electron": "45.8.2",
   "notes": [
-    "Baseball: your pitches now always stay inside the box",
-    "A badly timed throw is slower and drifts to the middle, so it is easier to hit"
+    "Tokyo is now a whole city: take the lift down and explore quiet houses, a temple quarter, the station, shopping streets, downtown and the river bank",
+    "New places to go into, from a supermarket and a department store to a tea house, plus an underground passage and hidden spots to find",
+    "Traffic that follows the lights, buses, scooters, cyclists and many more people who come and go",
+    "Press N for a city map, with a taxi home",
+    "Friends need this version too to join the same room"
   ],
   "files": [
     {
       "name": "app.asar",
-      "path": "files/0.21.2/app.asar",
-      "size": 3337899,
-      "sha256": "dc521d34bd43ffcba1f87aca33d41c186c361e80505d7f51e8d8190eedb96051"
+      "path": "files/0.22.0/app.asar",
+      "size": 3631347,
+      "sha256": "595be213d45c3e69f04eab080a60c87002480e515e4a43056d58bf424438fbbf"
     },
     {
       "name": "cherry-helper.exe",
-      "path": "files/0.21.2/cherry-helper.exe",
+      "path": "files/0.22.0/cherry-helper.exe",
       "size": 117248,
       "sha256": "50622ba7bcf7a1cf48465534028f31cb2dcf54b05f7e7aaea80a438a55b7b441"
     },
     {
       "name": "cherry-play.exe",
-      "path": "files/0.21.2/cherry-play.exe",
+      "path": "files/0.22.0/cherry-play.exe",
       "size": 134144,
       "sha256": "6a29865baadb5ffb5d97079f00ef47a2cfb1464f592606cb44f0dc807ea38c57"
     },
     {
       "name": "cherry.cur",
-      "path": "files/0.21.2/cherry.cur",
+      "path": "files/0.22.0/cherry.cur",
       "size": 158262,
       "sha256": "c63e7834c764173d30f70ed887570320a83ee6925e13c32516d727ece3edb630"
     }
