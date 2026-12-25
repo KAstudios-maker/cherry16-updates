@@ -1,5 +1,5 @@
 {
-  "version": "0.22.0",
+  "version": "0.22.1",
   "electron": "45.8.2",
   "notes": [
     "Tokyo is now a whole city: take the lift down and explore quiet houses, a temple quarter, the station, shopping streets, downtown and the river bank",
@@ -11,25 +11,25 @@
   "files": [
     {
       "name": "app.asar",
-      "path": "files/0.22.0/app.asar",
-      "size": 3631347,
-      "sha256": "595be213d45c3e69f04eab080a60c87002480e515e4a43056d58bf424438fbbf"
+      "path": "files/0.22.1/app.asar",
+      "size": 3632385,
+      "sha256": "b283359c8364deafe8589b964ab5952ac274ef4aad0aec0be498241ca8a4b1e2"
     },
     {
       "name": "cherry-helper.exe",
-      "path": "files/0.22.0/cherry-helper.exe",
+      "path": "files/0.22.1/cherry-helper.exe",
       "size": 117248,
       "sha256": "50622ba7bcf7a1cf48465534028f31cb2dcf54b05f7e7aaea80a438a55b7b441"
     },
     {
       "name": "cherry-play.exe",
-      "path": "files/0.22.0/cherry-play.exe",
+      "path": "files/0.22.1/cherry-play.exe",
       "size": 134144,
       "sha256": "6a29865baadb5ffb5d97079f00ef47a2cfb1464f592606cb44f0dc807ea38c57"
     },
     {
       "name": "cherry.cur",
-      "path": "files/0.22.0/cherry.cur",
+      "path": "files/0.22.1/cherry.cur",
       "size": 158262,
       "sha256": "c63e7834c764173d30f70ed887570320a83ee6925e13c32516d727ece3edb630"
     }
