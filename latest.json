@@ -1,35 +1,34 @@
 {
-  "version": "0.22.1",
+  "version": "0.24.0",
   "electron": "45.8.2",
   "notes": [
-    "Tokyo is now a whole city: take the lift down and explore quiet houses, a temple quarter, the station, shopping streets, downtown and the river bank",
-    "New places to go into, from a supermarket and a department store to a tea house, plus an underground passage and hidden spots to find",
-    "Traffic that follows the lights, buses, scooters, cyclists and many more people who come and go",
-    "Press N for a city map, with a taxi home",
-    "Friends need this version too to join the same room"
+    "A new menu slides in from the left: press Shift+Tab, or the Xbox or PlayStation button",
+    "Going to the home screen leaves your game running, and the menu takes you back to it",
+    "While Cherry16 is open, the Xbox button opens this menu instead of Windows' Game Bar",
+    "Xbox and PS4 controller buttons for Five Nights at Candy's 3, The Joy of Creation: Story Mode and Bendy and the Ink Machine, listed on each game's page"
   ],
   "files": [
     {
       "name": "app.asar",
-      "path": "files/0.22.1/app.asar",
-      "size": 3632385,
-      "sha256": "b283359c8364deafe8589b964ab5952ac274ef4aad0aec0be498241ca8a4b1e2"
+      "path": "files/0.24.0/app.asar",
+      "size": 3662247,
+      "sha256": "96690740a64eb85c8a7e4c4312236499fe45c8e46285e60a836cd8d7a20a1cf2"
     },
     {
       "name": "cherry-helper.exe",
-      "path": "files/0.22.1/cherry-helper.exe",
+      "path": "files/0.24.0/cherry-helper.exe",
       "size": 117248,
-      "sha256": "50622ba7bcf7a1cf48465534028f31cb2dcf54b05f7e7aaea80a438a55b7b441"
+      "sha256": "a1da759bf67b96d384531f80fee9ea621badbdb10d1023c02ff3ff07e0826d72"
     },
     {
       "name": "cherry-play.exe",
-      "path": "files/0.22.1/cherry-play.exe",
-      "size": 134144,
-      "sha256": "6a29865baadb5ffb5d97079f00ef47a2cfb1464f592606cb44f0dc807ea38c57"
+      "path": "files/0.24.0/cherry-play.exe",
+      "size": 138240,
+      "sha256": "17ac746458c9f7415fe4fe3985bb2e281db2531163cff644273e9d083a371b50"
     },
     {
       "name": "cherry.cur",
-      "path": "files/0.22.1/cherry.cur",
+      "path": "files/0.24.0/cherry.cur",
       "size": 158262,
       "sha256": "c63e7834c764173d30f70ed887570320a83ee6925e13c32516d727ece3edb630"
     }
